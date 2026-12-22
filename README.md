@@ -1,4 +1,4 @@
-# Ramaiah-Kunchala
+
 # 👋 Hi, I'm Ramaiah Kunchala
 
 ### Data Annotation Specialist | AI Data Quality Analyst | NLP & LLM Enthusiast
